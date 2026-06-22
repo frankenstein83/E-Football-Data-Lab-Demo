@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="E-Football Data Lab">
+  <defs>
+    <linearGradient id="bg" x1="86" y1="50" x2="426" y2="462" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#a7d447"/>
+      <stop offset="0.52" stop-color="#5f9f2f"/>
+      <stop offset="1" stop-color="#1f3d15"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="144" y1="104" x2="392" y2="408" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.98"/>
+      <stop offset="1" stop-color="#eaf5e4" stop-opacity="0.94"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <path d="M74 256h364M256 74v364" stroke="#eaf7df" stroke-width="10" stroke-opacity="0.48"/>
+  <circle cx="256" cy="256" r="82" fill="none" stroke="#f5ffe9" stroke-width="10" stroke-opacity="0.6"/>
+  <rect x="112" y="118" width="288" height="276" rx="48" fill="url(#panel)" stroke="#ffffff" stroke-width="8"/>
+  <path d="M178 324V204h48c39 0 66 24 66 60s-27 60-66 60h-48Zm44-37h3c14 0 24-9 24-23s-10-23-24-23h-3v46Zm92 37V204h45v83h64v37H314Z" fill="#17210e"/>
+  <circle cx="384" cy="142" r="42" fill="#17210e"/>
+  <path d="M384 116l9 18 20 3-14 14 3 20-18-9-18 9 3-20-14-14 20-3 9-18Z" fill="#ffffff"/>
+</svg>
